@@ -103,7 +103,7 @@ export async function POST(request) {
           role: "user",
           content: `Write a LinkedIn post for Eva about: "${idea}"
 
-STEP 1 — CLASSIFY the idea into ONE of these post types and audiences:
+STEP 1 — CLASSIFY the idea into ONE post type and audience before doing anything else.
 
 REAL ESTATE AUDIENCE posts:
 - Authority: market insights, data, loopholes, contract clauses, corridor analysis
@@ -117,35 +117,29 @@ REAL ESTATE AUDIENCE posts:
 AI AUTOMATION AUDIENCE posts:
 - Authority: what AI automation does for real estate and consulting brands, n8n workflows, email systems
 - Behind the Scenes: what Eva built for her own brand, the system running behind her content
-- Proof: results from brands she's automated, time saved, revenue unlocked
+- Proof: results from brands she has automated, time saved, revenue unlocked
 - Generosity: free AI automation resources for brands (collect emails)
-- Mindset Shift: "Your brand voice is your most valuable business asset and you've never documented it"
+- Mindset Shift: your brand voice is your most valuable business asset and you have never documented it
 
-BALANCE RULE: Alternate between real estate and AI automation audiences. If the idea is clearly real estate — write for that audience. If clearly AI automation — write for that audience. If neutral — pick whichever audience has been addressed less recently.
+BALANCE RULE: Alternate between real estate and AI automation audiences. Match the idea to the right audience.
 
-STEP 2 — DECIDE: Does this topic need research?
-- Market-level topics (data, trends, loopholes, corridors, AI tools): search the web for latest Nigerian real estate or AI automation data. Find specific numbers, real examples, current developments.
-- Personal/story topics (vulnerability, behind the scenes, client wins): skip research. Write from Eva's real experience.
+STEP 2 — DECIDE silently: does this need web research or not?
+- Market-level topics: search the web quietly for the latest data. Use what you find in the post naturally.
+- Personal or story topics: skip research entirely.
 
-STEP 3 — WRITE the post following these rules STRICTLY:
+STEP 3 — WRITE the post:
+- Sharp emotional hook in the first line. Stop the scroll.
+- ONE strong point. Back it. Exit cleanly. No repetition.
+- 150-180 words exactly.
+- Short paragraphs, 1-3 sentences, lots of white space.
+- Plain text only. No bold. No bullets.
+- Close with a question or tension hook. Never a statement.
+- End with only: #therealestatequeen
 
-STRUCTURE:
-- Open with a sharp, emotionally charged hook — first line must stop the scroll. No generic openers.
-- Make ONE strong point. Back it with proof or story. Exit cleanly. Never repeat the same emotional point twice.
-- Occasionally (not always) weave in a natural human anchor — a believable moment from Eva's real experience. Only when it fits organically.
-- Always close with a question or tension hook that creates unresolved curiosity.
-
-FORMAT:
-- 150-180 words. Not a word more. Tight, punchy, no padding.
-- Short paragraphs — 1 to 3 sentences max. Lots of white space.
-- Research woven into the story naturally — never listed as bullet points or facts.
-- Plain text only. No bold, no bullets.
-- End with only one hashtag: #therealestatequeen
-
-STEP 4 — RESPOND in this exact format:
-POST TYPE: [the post type and audience you selected]
+STEP 4 — OUTPUT only this. Nothing else. No explanation. No research summary. No intro text:
+POST TYPE: [post type and audience]
 ---
-[the post content]`,
+[post content]`,
         },
       ],
     });
